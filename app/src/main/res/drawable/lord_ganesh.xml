@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  LORD GANESH DEVOTIONAL EMBLEM:
+  Shown at the top of the Jyotish Kundali analysis screen and PDF export.
+  You can optionally replace this vector with a high-res image: app/src/main/res/drawable/lord_ganesh.png
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#660F24"
+        android:pathData="M60,4 A56,56 0 1,1 59.99,4 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E5B869"
+        android:strokeWidth="2.5"
+        android:pathData="M60,6 A54,54 0 1,1 59.99,6 Z" />
+    <!-- Crown (Mukut) -->
+    <path
+        android:fillColor="#E5B869"
+        android:pathData="M45,35 L60,18 L75,35 Z" />
+    <path
+        android:fillColor="#F8F1E5"
+        android:pathData="M43,36 L77,36 L74,41 L46,41 Z" />
+    <!-- Ears -->
+    <path
+        android:fillColor="#E5B869"
+        android:pathData="M40,42 C25,40 22,56 30,66 C35,70 40,66 42,58 Z" />
+    <path
+        android:fillColor="#E5B869"
+        android:pathData="M80,42 C95,40 98,56 90,66 C85,70 80,66 78,58 Z" />
+    <!-- Face & Trunk -->
+    <path
+        android:fillColor="#F8F1E5"
+        android:pathData="M42,42 C42,35 78,35 78,42 C80,55 74,66 64,68 C63,76 68,81 74,79 C78,78 78,84 72,86 C60,89 54,79 55,68 C45,66 40,55 42,42 Z" />
+    <!-- Tilak -->
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M58,43 L62,43 L60,51 Z" />
+    <!-- Lotus Base -->
+    <path
+        android:fillColor="#E5B869"
+        android:pathData="M28,94 C40,86 80,86 92,94 C80,102 40,102 28,94 Z" />
+</vector>

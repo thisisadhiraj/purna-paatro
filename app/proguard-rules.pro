@@ -1,0 +1,2 @@
+-keep class com.purnapatro.app.domain.** { *; }
+-keep class com.purnapatro.app.data.** { *; }
